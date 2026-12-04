@@ -1,8 +1,8 @@
 ### MACHINE-PARSEABLE JSON ###
 {
-  "updated_at_utc": "2026-12-03T01:33:39Z",
-  "updated_at_wib": "2026-12-03T08:33:39+07:00",
-  "duration_seconds": 0.23,
+  "updated_at_utc": "2026-12-04T03:52:23Z",
+  "updated_at_wib": "2026-12-04T10:52:23+07:00",
+  "duration_seconds": 0.16,
   "ua_count": 40,
   "source": "useragents.me (desktop + mobile)",
   "status": "success"
@@ -12,9 +12,9 @@
 ================================================================
         User-Agent List -- Status Pembaruan Terakhir
 ================================================================
-Waktu Update (UTC) : 2026-12-03 01:33:39 UTC
-Waktu Update (WIB) : 2026-12-03 08:33:39 WIB
-Durasi             : 0.23 detik
+Waktu Update (UTC) : 2026-12-04 03:52:23 UTC
+Waktu Update (WIB) : 2026-12-04 10:52:23 WIB
+Durasi             : 0.16 detik
 ================================================================
 Sumber             : useragents.me (desktop + mobile)
 Total UA di ua.txt :     40 entri
